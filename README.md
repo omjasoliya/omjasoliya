@@ -5,7 +5,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=omjasoliya&label=Profile%20views&color=0e75b6&style=flat" alt="omjasoliya" /> </p>
 
-- 🌱 I’m currently learning **Machine Learnig**
+- 🌱 I’m currently exploring in  **How to Automate Manual things...**
 
 - 👯 I’m looking to collaborate on **AI - ML - DL - LLM Projects**
 
