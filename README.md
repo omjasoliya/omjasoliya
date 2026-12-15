@@ -9,7 +9,7 @@
 
 - 👯 I’m looking to collaborate on **AI - ML - DL - LLM Projects**
 
-- 👨‍💻 All of my projects are available at [https://omjasoliya.web.app](https://omjasoliya.web.app)
+- 👨‍💻 All of my projects are available at [https://omjasoliya.online](https://omjasoliya.online)
 
 - 📫 How to reach me **omdjasoliya45@gmail.com**
 
